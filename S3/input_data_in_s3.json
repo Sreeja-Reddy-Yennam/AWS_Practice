@@ -1,0 +1,14 @@
+[
+  {
+    "customerId": 101,
+    "name": "Priya",
+    "age": 27,
+    "city": "Hyderabad"
+  },
+  {
+    "customerId": 102,
+    "name": "Rahul",
+    "age": 30,
+    "city": "Bangalore"
+  }
+]

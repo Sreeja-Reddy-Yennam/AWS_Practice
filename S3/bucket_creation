@@ -1,0 +1,12 @@
+import boto3
+
+s3 = boto3.client("s3", region_name="ap-south-1")
+
+response = s3.create_bucket(
+    Bucket="employee-etl-project-2026",
+    CreateBucketConfiguration={
+        "LocationConstraint": "ap-south-1"
+    }
+)
+
+print(response)
